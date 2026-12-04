@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Calcular tu IMC</title>
+  <!-- Carga de Tailwind CSS v4 por CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
+</head>
+<body class="bg-black text-white font-sans antialiased">
+  <!-- Barra de navegación superior fija con logo y enlace de retorno -->
+  <header class="sticky top-0 z-50 bg-black border-b-4 border-red-600">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between px-5 py-3">
+      <a href="tailwind.html" class="text-3xl font-extrabold tracking-widest uppercase">POWER<span class="text-red-600">GYM</span></a>
+      <a href="tailwind.html" class="border border-red-600 text-red-500 hover:bg-red-600 hover:text-white transition px-4 py-1.5 rounded-lg text-sm font-bold">← Volver al inicio</a>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal del módulo de cálculo de IMC -->
+  <main class="max-w-5xl mx-auto px-5 py-12">
+    <div class="bg-neutral-900 border border-neutral-800 border-t-4 border-t-red-600 rounded-2xl p-6 md:p-8 shadow-2xl">
+      <h1 class="text-3xl font-extrabold uppercase mb-1">Dashboard <span class="text-red-600">IMC</span></h1>
+      <p class="text-neutral-400 mb-6">Calcula tu Índice de Masa Corporal y recibe tu plan de entrenamiento recomendado.</p>
+      <!-- Formulario responsivo de ingreso de peso, altura y objetivo -->
+      <form id="form-imc" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+        <input type="number" id="imc-peso" placeholder="Peso (kg) ej. 72" min="20" max="300" step="0.1" required class="p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white">
+        <input type="number" id="imc-altura" placeholder="Altura (cm) ej. 175" min="100" max="250" step="1" required class="p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white">
+        <select id="imc-objetivo" class="p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white">
+          <option value="salud">Objetivo: Salud general</option>
+          <option value="fuerza">Objetivo: Ganar fuerza / músculo</option>
+          <option value="grasa">Objetivo: Bajar porcentaje de grasa</option>
+        </select>
+        <div class="md:col-span-3">
+          <button type="submit" class="bg-red-600 hover:bg-red-500 text-white font-bold uppercase px-6 py-3 rounded-lg shadow-lg transition cursor-pointer">Calcular y ver resumen</button>
+        </div>
+      </form>
+
+      <!-- Panel de resultados (oculto hasta calcular) con indicador, barra y recomendaciones -->
+      <section id="imc-dashboard" class="hidden pt-4 border-t border-neutral-800">
+        <div class="flex justify-between items-center mb-3">
+          <span id="imc-numero" class="text-5xl font-extrabold text-white">0.0</span>
+          <span id="imc-badge" class="px-4 py-1 rounded-full text-xs font-bold uppercase">-</span>
+        </div>
+        <div class="w-full h-3 bg-neutral-800 rounded-full overflow-hidden mb-6">
+          <div id="imc-barra-fill" class="h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <div class="bg-neutral-800/80 border-l-4 border-red-600 p-4 rounded-lg">
+            <span class="text-xs text-neutral-400 uppercase block mb-1">Entrenamiento</span>
+            <strong id="dash-entrenamiento" class="text-lg text-white">-</strong>
+          </div>
+          <div class="bg-neutral-800/80 border-l-4 border-red-600 p-4 rounded-lg">
+            <span class="text-xs text-neutral-400 uppercase block mb-1">Frecuencia</span>
+            <strong id="dash-frecuencia" class="text-lg text-white">-</strong>
+          </div>
+          <div class="bg-neutral-800/80 border-l-4 border-red-600 p-4 rounded-lg">
+            <span class="text-xs text-neutral-400 uppercase block mb-1">Duración</span>
+            <strong id="dash-duracion" class="text-lg text-white">-</strong>
+          </div>
+        </div>
+        <p id="imc-consejo" class="text-sm text-neutral-300"></p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Script con la lógica de cálculo y renderizado del IMC -->
+  <script src="js/imc.js"></script>
+</body>
+</html>

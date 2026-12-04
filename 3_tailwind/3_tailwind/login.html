@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Iniciar Sesión</title>
+  <!-- Carga Tailwind CSS v4 y define la animación de entrada -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
+  <style>
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.98);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white font-sans antialiased min-h-screen flex flex-col justify-between">
+
+  <!-- Barra de navegación superior fija con botón de tema y retorno -->
+  <header class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b-4 border-red-600">
+    <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-5 py-3 gap-3">
+      <a href="tailwind.html" class="text-3xl font-extrabold tracking-widest uppercase group">
+        POWER<span class="text-red-600 inline-block transition-transform duration-300 group-hover:scale-110">GYM</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <button type="button" id="btn-tema"
+          class="border border-neutral-700 hover:border-red-500 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-all hover:scale-105">
+          ☀️ Modo Claro
+        </button>
+        <a href="tailwind.html"
+          class="border border-red-600 text-red-500 hover:bg-red-600 hover:text-white transition-all duration-300 hover:scale-105 px-4 py-1.5 rounded-lg text-sm font-bold">
+          ← Volver al inicio
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal centrado con la tarjeta de inicio de sesión -->
+  <main class="max-w-md w-full mx-auto px-5 py-12 animate-[fadeUp_0.6s_ease-out_both]">
+    <div
+      class="auth-box bg-neutral-900 border border-neutral-800 border-t-4 border-t-red-600 rounded-2xl p-7 shadow-2xl">
+      <h1 class="text-2xl font-extrabold uppercase mb-1">
+        Acceso <span class="text-red-600">POWER GYM</span>
+      </h1>
+      <p class="text-neutral-400 text-sm mb-6">Ingresa para ver tu carné digital, reservar clases y registrar tu
+        progreso.</p>
+
+      <!-- Formulario de registro e ingreso con selección de rol -->
+      <form id="form-login" class="space-y-4">
+        <div>
+          <label for="login-nombre" class="block text-xs font-bold uppercase text-neutral-400 mb-1">Tu nombre</label>
+          <input type="text" id="login-nombre" placeholder="Ej. Jefferson Molleapaza" required
+            class="w-full p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white transition-colors">
+        </div>
+
+        <div>
+          <label for="login-email" class="block text-xs font-bold uppercase text-neutral-400 mb-1">Correo
+            electrónico</label>
+          <input type="email" id="login-email" placeholder="socio@powergym.pe" required
+            class="w-full p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white transition-colors">
+        </div>
+
+        <div>
+          <label for="login-rol" class="block text-xs font-bold uppercase text-neutral-400 mb-1">Rol de acceso</label>
+          <select id="login-rol"
+            class="w-full p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white">
+            <option value="usuario">Socio (Usuario)</option>
+            <option value="admin">Administrador</option>
+          </select>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-red-600 hover:bg-red-500 text-white font-bold uppercase py-3 rounded-lg shadow-lg shadow-red-600/25 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer">
+          Entrar / Registrarme
+        </button>
+      </form>
+
+      <!-- Botones de acceso rápido para pruebas como Socio o Administrador -->
+      <div class="grid grid-cols-2 gap-3 mt-5 pt-5 border-t border-neutral-800">
+        <button type="button" id="demo-user"
+          class="bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white text-xs font-bold uppercase py-2.5 rounded-lg transition-all hover:scale-105 active:scale-95 cursor-pointer">
+          Demo Socio
+        </button>
+        <button type="button" id="demo-admin"
+          class="bg-red-800 hover:bg-red-700 text-white text-xs font-bold uppercase py-2.5 rounded-lg transition-all hover:scale-105 active:scale-95 cursor-pointer">
+          Demo Admin
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de página institucional -->
+  <footer class="bg-black border-t border-neutral-800 py-4 text-center text-xs text-neutral-500">
+    &copy; 2026 POWER GYM PERÚ
+  </footer>
+
+  <!-- Lógica de autenticación en localStorage y redirección según rol -->
+  <script src="js/auth.js"></script>
+  <script>
+    document.getElementById('form-login').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = document.getElementById('login-nombre').value.trim();
+      var email = document.getElementById('login-email').value.trim();
+      var rol = document.getElementById('login-rol').value;
+      window.PowerGymAuth.setUser({ nombre: nombre, email: email, rol: rol });
+      window.location.href = rol === 'admin' ? 'admin.html' : 'perfil.html';
+    });
+
+    document.getElementById('demo-user').addEventListener('click', function () {
+      window.PowerGymAuth.setUser({ nombre: 'Jefferson Molleapaza', email: 'socio@powergym.pe', rol: 'usuario' });
+      window.location.href = 'perfil.html';
+    });
+
+    document.getElementById('demo-admin').addEventListener('click', function () {
+      window.PowerGymAuth.setUser({ nombre: 'Admin PowerGym', email: 'admin@powergym.pe', rol: 'admin' });
+      window.location.href = 'admin.html';
+    });
+  </script>
+</body>
+
+</html>
