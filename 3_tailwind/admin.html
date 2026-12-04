@@ -1,33 +1,72 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>POWER GYM | Panel Admin</title>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/drawer.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
   <style>
-    .admin-box { max-width: 900px; margin: 40px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
   </style>
 </head>
-<body>
-  <header class="navbar">
-    <a href="tailwind.html" class="logo">POWER<span>GYM</span></a>
-    <nav><ul class="menu"><li><a href="tailwind.html">← Volver al inicio</a></li></ul></nav>
+
+<body class="bg-black text-white font-sans antialiased min-h-screen flex flex-col justify-between">
+
+  <header class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b-4 border-red-600">
+    <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-5 py-3 gap-3">
+      <a href="tailwind.html" class="text-3xl font-extrabold tracking-widest uppercase group">
+        POWER<span class="text-red-600 inline-block transition-transform duration-300 group-hover:scale-110">GYM</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-3 text-sm font-bold">
+        <a href="tailwind.html" class="text-gray-300 hover:text-red-500 transition-colors">Inicio</a>
+        <a href="perfil.html" class="text-gray-300 hover:text-red-500 transition-colors">Perfil</a>
+        <a href="progreso.html" class="text-gray-300 hover:text-red-500 transition-colors">Progreso</a>
+        <button type="button" id="btn-tema"
+          class="border border-neutral-700 hover:border-red-500 px-3 py-1 rounded-lg text-xs cursor-pointer transition-all hover:scale-105">☀️
+          Modo Claro</button>
+        <a href="tailwind.html"
+          class="border border-red-600 text-red-500 hover:bg-red-600 hover:text-white transition-all hover:scale-105 px-4 py-1.5 rounded-lg text-xs uppercase">←
+          Volver</a>
+      </div>
+    </nav>
   </header>
 
-  <main style="padding: 0 20px;">
-    <div class="admin-box">
-      <h1 style="margin-top:0; text-transform:uppercase;">Panel <span style="color:#e53935;">Administrador</span></h1>
-      <p style="color:#aaa;">Administra planes del gimnasio (guardados en localStorage).</p>
-      <form class="drawer-form" id="form-plan" style="max-width:460px;">
-        <input type="text" id="plan-nombre" placeholder="Nombre del plan (ej. Plan Black)" required>
-        <input type="text" id="plan-precio" placeholder="Precio (ej. S/ 149 / mes)" required>
-        <button type="submit" class="btn">Agregar Plan</button>
+  <main class="max-w-4xl w-full mx-auto px-5 py-12 animate-[fadeUp_0.6s_ease-out_both]">
+    <div
+      class="admin-box bg-neutral-900 border border-neutral-800 border-t-4 border-t-red-600 rounded-2xl p-6 md:p-8 shadow-2xl">
+      <h1 class="text-3xl font-extrabold uppercase mb-1">Panel <span class="text-red-600">Administrador</span></h1>
+      <p class="text-neutral-400 text-sm mb-6">Administra planes del gimnasio guardados en <code
+          class="text-red-400">powergym_planes</code>.</p>
+
+      <form id="form-plan" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+        <input type="text" id="plan-nombre" placeholder="Nombre del plan (ej. Plan Black)" required
+          class="p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white text-sm transition-colors">
+        <input type="text" id="plan-precio" placeholder="Precio (ej. S/ 149 / mes)" required
+          class="p-3 bg-neutral-800 border border-neutral-700 focus:border-red-500 focus:outline-none rounded-lg text-white text-sm transition-colors">
+        <button type="submit"
+          class="bg-red-600 hover:bg-red-500 text-white font-bold uppercase py-3 px-4 rounded-lg shadow-lg shadow-red-600/25 transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer text-sm">
+          + Agregar Plan
+        </button>
       </form>
-      <ul class="drawer-lista" id="lista-planes"></ul>
+
+      <ul id="lista-planes" class="space-y-3"></ul>
     </div>
   </main>
+
+  <footer class="bg-black border-t border-neutral-800 py-4 text-center text-xs text-neutral-500">
+    &copy; 2026 POWER GYM PERÚ — Panel Administrador
+  </footer>
 
   <script src="js/auth.js"></script>
   <script>
@@ -36,18 +75,25 @@
 
     var KEY = 'powergym_planes';
     function getPlanes() {
-      try { return JSON.parse(localStorage.getItem(KEY)) || [{ nombre: 'Plan Básico', precio: 'S/ 89 / mes' }, { nombre: 'Plan Pro', precio: 'S/ 129 / mes' }]; }
-      catch (e) { return []; }
+      try {
+        return JSON.parse(localStorage.getItem(KEY)) || [
+          { nombre: 'Plan Básico', precio: 'S/ 89 / mes' },
+          { nombre: 'Plan Pro', precio: 'S/ 129 / mes' }
+        ];
+      } catch (e) { return []; }
     }
+
     function renderPlanes() {
       var ul = document.getElementById('lista-planes');
       ul.innerHTML = '';
       getPlanes().forEach(function (p, i) {
         var li = document.createElement('li');
-        li.className = 'drawer-item';
-        li.innerHTML = '<div><strong>' + p.nombre + '</strong><br>' + p.precio + '</div>';
+        li.className = 'bg-neutral-800 border-l-4 border-red-600 p-4 rounded-lg flex justify-between items-center gap-3 text-sm transition-all duration-300 hover:translate-x-1 hover:bg-neutral-800/90';
+        li.innerHTML = '<div><strong class="text-white text-base">' + p.nombre + '</strong><br><span class="text-red-400 font-bold">' + p.precio + '</span></div>';
+
         var b = document.createElement('button');
-        b.className = 'btn-eliminar';
+        b.type = 'button';
+        b.className = 'bg-red-700 hover:bg-red-600 text-white px-3 py-1.5 rounded text-xs font-bold cursor-pointer transition-transform hover:scale-110 active:scale-95';
         b.textContent = '✕';
         b.onclick = function () {
           var arr = getPlanes();
@@ -59,15 +105,21 @@
         ul.appendChild(li);
       });
     }
+
     document.getElementById('form-plan').addEventListener('submit', function (e) {
       e.preventDefault();
       var arr = getPlanes();
-      arr.push({ nombre: document.getElementById('plan-nombre').value.trim(), precio: document.getElementById('plan-precio').value.trim() });
+      arr.push({
+        nombre: document.getElementById('plan-nombre').value.trim(),
+        precio: document.getElementById('plan-precio').value.trim()
+      });
       localStorage.setItem(KEY, JSON.stringify(arr));
       this.reset();
       renderPlanes();
     });
+
     renderPlanes();
   </script>
 </body>
+
 </html>
