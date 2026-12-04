@@ -1,3 +1,4 @@
+/* Fuentes locales (WOFF2, WOFF, TTF) */
 @font-face {
   font-family: 'Oswald';
   src: url('../fonts/Oswald-Regular.woff2') format('woff2'),
@@ -45,6 +46,7 @@ a { color: inherit; text-decoration: none; }
 h1, h2, h3 { font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
 
 .seccion {
+  /* Evita colapso de margenes */
   overflow: auto;
   padding: 60px 20px;
 }
@@ -58,6 +60,7 @@ h1, h2, h3 { font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
   position: sticky;
   top: 0;
   z-index: 100;
+  /* Fallback hex antes de rgba */
   background: #000000;
   background: rgba(0, 0, 0, 0.92);
   border-bottom: 3px solid #e10600;
