@@ -1,160 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="POWER GYM: Transforma tu cuerpo, fortalece tu mente.">
-  <title>POWER GYM | CSS propio compatible</title>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/drawer.css">
+<meta charset="UTF-8">
+<title>Inicio - PowerGym</title>
+<link rel="stylesheet" href="css/propio.css">
 </head>
 <body>
+<header><div class="logo">POWERGYM 💪</div><nav><a href="index.html">Inicio</a><a href="planes.html">Planes</a><a href="locales.html">Sedes</a><a href="entrenadores.html">Entrenadores</a></nav></header>
+<div class="container">
+<h1>Entrena con todo, logra tu meta 💪</h1>
+<p>Tu mejor versión empieza hoy en PowerGym</p>
+<a href="planes.html" class="btn">Ver Planes</a>
+<a href="locales.html" class="btn">Ver Sedes</a>
 
+<h2 style="margin-top:40px">¿Por qué PowerGym?</h2>
+<div class="grid">
+<div class="card"><h3>🏋️ Equipos modernos</h3><p>Máquinas nuevas y área de pesas completa.</p></div>
+<div class="card"><h3>👨‍🏫 Entrenadores expertos</h3><p>Te acompañan en todo tu proceso.</p></div>
+<div class="card"><h3>🕐 Abierto todos los días</h3><p>De 6:00 am a 10:00 pm.</p></div>
+</div>
 
-  <header class="navbar">
-    <a href="#inicio" class="logo">POWER<span>GYM</span></a>
-    <nav>
-      <ul class="menu">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#horarios">Horarios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-    <button type="button" class="btn-drawer" id="btn-abrir-drawer" aria-label="Abrir reservas">☰</button>
-  </header>
-
-
-  <section class="hero" id="inicio">
-    <div class="hero-contenido">
-      <h1>Bienvenido a <span>POWER GYM</span></h1>
-      <p>Transforma tu cuerpo, fortalece tu mente. Entrena con equipos modernos y entrenadores certificados en el corazón de Lima.</p>
-      <a href="#servicios" class="btn">Conoce nuestros servicios</a>
-    </div>
-  </section>
-
-  <div class="promo">🔥 Promoción de verano: 20% de descuento en tu primera mensualidad. ¡Inscríbete hasta el 31 de enero!</div>
-
-
-  <section class="seccion" id="servicios">
-    <div class="contenedor">
-      <h2>Nuestros <span>servicios</span></h2>
-      <p class="subtitulo">Elige el entrenamiento que mejor se adapta a tus objetivos.</p>
-
-      <div class="galeria">
-        <article class="tarjeta">
-          <img src="img/musculacion.svg" alt="Musculación en POWER GYM" width="800" height="500">
-          <div class="tarjeta-cuerpo">
-            <h3>Musculación</h3>
-            <p>Zona de pesas libres y máquinas guiadas para ganar fuerza y masa muscular con rutinas progresivas.</p>
-            <span class="precio">S/ 89 <small>/ mes</small></span>
-            <a href="#contacto" class="btn">Reservar clase</a>
-          </div>
-        </article>
-
-        <article class="tarjeta">
-          <img src="img/cardio.svg" alt="Entrenamiento cardiovascular en POWER GYM" width="800" height="500">
-          <div class="tarjeta-cuerpo">
-            <h3>Entrenamiento cardiovascular</h3>
-            <p>Cintas, bicicletas y elípticas con control de ritmo cardíaco para mejorar tu resistencia y quemar grasa.</p>
-            <span class="precio">S/ 79 <small>/ mes</small></span>
-            <a href="#contacto" class="btn">Reservar clase</a>
-          </div>
-        </article>
-
-        <article class="tarjeta">
-          <img src="img/funcional.svg" alt="Entrenamiento funcional en POWER GYM" width="800" height="500">
-          <div class="tarjeta-cuerpo">
-            <h3>Entrenamiento funcional</h3>
-            <p>Circuitos grupales de alta intensidad con kettlebells, TRX y peso corporal para moverte mejor cada día.</p>
-            <span class="precio">S/ 99 <small>/ mes</small></span>
-            <a href="#contacto" class="btn">Reservar clase</a>
-          </div>
-        </article>
-
-        <article class="tarjeta">
-          <img src="img/personalizado.svg" alt="Entrenamiento personalizado en POWER GYM" width="800" height="500">
-          <div class="tarjeta-cuerpo">
-            <h3>Entrenamiento personalizado</h3>
-            <p>Plan individual diseñado por un entrenador certificado, con evaluación inicial y seguimiento semanal.</p>
-            <span class="precio">S/ 199 <small>/ mes</small></span>
-            <a href="#contacto" class="btn">Reservar clase</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <section class="seccion" id="horarios" style="background:#111111;">
-    <div class="contenedor">
-      <h2>Nuestros <span>horarios</span></h2>
-      <p class="subtitulo">Lunes a viernes: 5:00 a. m. – 11:00 p. m.<br>Sábados: 6:00 a. m. – 8:00 p. m.<br>Domingos y feriados: 8:00 a. m. – 2:00 p. m.</p>
-    </div>
-  </section>
-
-
-  <section class="seccion contacto" id="contacto">
-    <div class="contenedor">
-      <h2>Suscríbete y <span>empieza hoy</span></h2>
-      <p class="subtitulo">Déjanos tu correo y te enviaremos la promoción y los horarios de clases.</p>
-      <form class="formulario" id="form-suscripcion" novalidate>
-        <label for="correo">Correo electrónico</label>
-        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
-        <button type="submit" class="btn">Quiero suscribirme</button>
-        <div class="mensaje" id="mensaje" role="status"></div>
-      </form>
-    </div>
-  </section>
-
-
-  <footer class="pie">
-    <div class="pie-grid">
-      <div class="pie-col">
-        <h4>POWER GYM</h4>
-        <p>Transforma tu cuerpo, fortalece tu mente.</p>
-      </div>
-      <div class="pie-col">
-        <h4>Contacto</h4>
-        <p>Av. Arequipa 1234, Lince, Lima, Perú</p>
-        <p>Teléfono: (01) 555-0123</p>
-        <p>contacto@powergym.pe</p>
-      </div>
-      <div class="pie-col">
-        <h4>Horarios</h4>
-        <p>Lun–Vie: 5:00 a. m. – 11:00 p. m.</p>
-        <p>Sáb: 6:00 a. m. – 8:00 p. m.</p>
-        <p>Dom: 8:00 a. m. – 2:00 p. m.</p>
-      </div>
-    </div>
-    <p class="copy">© 2026 POWER GYM · Proyecto académico (negocio ficticio)<br>
-      <span class="navegador-detectado" id="navegador">Navegador: detectando…</span></p>
-  </footer>
-
-  <div class="drawer-backdrop" id="drawer-backdrop"></div>
-  <aside class="drawer" id="drawer-reservas" aria-label="Panel lateral POWER GYM">
-    <div class="drawer-header">
-      <h3>POWER GYM</h3>
-      <button type="button" class="btn-cerrar-drawer" id="btn-cerrar-drawer" aria-label="Cerrar">✕</button>
-    </div>
-    <div class="drawer-tabs" style="grid-template-columns: 1fr; gap: 10px; background: transparent; padding: 0;">
-      <p id="drawer-user-info" style="margin: 0 0 6px; font-size: 13px; color: #cccccc;"></p>
-      <a href="imc.html" class="btn" style="display:block; text-align:center; text-decoration:none;">Calcular tu IMC →</a>
-      <a href="login.html" id="link-login" class="btn" style="display:block; text-align:center; text-decoration:none; background:#222;">Iniciar Sesión / Registro</a>
-      <a href="perfil.html" id="link-perfil" class="btn" style="display:none; text-align:center; text-decoration:none; background:#222;">Mi Perfil</a>
-      <a href="admin.html" id="link-admin" class="btn" style="display:none; text-align:center; text-decoration:none; background:#b71c1c;">Panel Admin</a>
-      <button type="button" id="btn-tema" class="btn" style="background:#1f1f1f; border:1px solid #444;">☀️ Modo Claro</button>
-      <button type="button" id="btn-logout" class="btn" style="display:none; background:#333;">Cerrar Sesión</button>
-    </div>
-  </aside>
-
-  <button type="button" class="btn-arriba" id="btn-arriba" aria-label="Volver arriba">↑</button>
-
-  <script src="js/auth.js"></script>
-  <script src="js/reservas.js"></script>
-  <script src="js/imc.js"></script>
-  <script src="js/app.js"></script>
+<h2 style="margin-top:40px">Contacto</h2>
+<div class="card"><p>📍 Av. Principal 123, San Miguel</p><p>📞 987 654 321</p><p>📧 contacto@powergym.pe</p></div>
+</div>
 </body>
 </html>
