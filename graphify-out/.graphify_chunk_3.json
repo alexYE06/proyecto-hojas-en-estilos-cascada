@@ -1,0 +1,241 @@
+{
+  "nodes": [
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_screenshot",
+      "label": "Chrome Blink Desktop Screenshot (Custom CSS)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "label": "Power Gym Desktop Web UI (Custom CSS)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_dark_red_theme",
+      "label": "Dark Mode with Red Accent Athletic Theme",
+      "file_type": "rationale",
+      "rationale": "Uses dark charcoal/black surfaces with crimson red accents, pill buttons, and bold white uppercase headings to convey high-energy gym branding and clear CTA hierarchy.",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_header_navbar",
+      "label": "Header Navigation Bar (Power Gym)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_hero_section",
+      "label": "Hero Section (Bienvenido a Power Gym)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_promo_banner",
+      "label": "Summer Promotion Full-Width Red Banner",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_services_card_grid",
+      "label": "Nuestros Servicios 3-Column Card Grid",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_schedules_section",
+      "label": "Nuestros Horarios Centered Schedule Block",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_subscription_form",
+      "label": "Email Subscription Form (Suscríbete y Empieza Hoy)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_footer_layout",
+      "label": "Three-Column Footer with Contact, Hours, and Chrome Blink Badge",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_screenshot",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_dark_red_theme",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_header_navbar",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_hero_section",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_promo_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_services_card_grid",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_schedules_section",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_subscription_form",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_power_gym_ui",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_footer_layout",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_capturas_chrome_blink_escritorio_hero_section",
+      "target": "1_css_propio_capturas_chrome_blink_escritorio_services_card_grid",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "1_css_propio_capturas_chrome_blink_escritorio_landing_page_sections",
+      "label": "Power Gym Desktop Landing Page Section Flow",
+      "nodes": [
+        "1_css_propio_capturas_chrome_blink_escritorio_header_navbar",
+        "1_css_propio_capturas_chrome_blink_escritorio_hero_section",
+        "1_css_propio_capturas_chrome_blink_escritorio_promo_banner",
+        "1_css_propio_capturas_chrome_blink_escritorio_services_card_grid",
+        "1_css_propio_capturas_chrome_blink_escritorio_schedules_section",
+        "1_css_propio_capturas_chrome_blink_escritorio_subscription_form",
+        "1_css_propio_capturas_chrome_blink_escritorio_footer_layout"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\capturas\\chrome_blink_escritorio.png": 1
+  }
+}

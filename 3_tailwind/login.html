@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Iniciar Sesión</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/drawer.css">
+  <style>
+    .auth-box { max-width: 460px; margin: 50px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
+    .demo-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="tailwind.html" class="logo">POWER<span>GYM</span></a>
+    <nav><ul class="menu"><li><a href="tailwind.html">← Volver al inicio</a></li></ul></nav>
+  </header>
+
+  <main style="padding: 0 20px;">
+    <div class="auth-box">
+      <h1 style="margin-top:0; text-transform:uppercase;">Acceso <span style="color:#e53935;">POWER GYM</span></h1>
+      <form class="drawer-form" id="form-login">
+        <input type="text" id="login-nombre" placeholder="Tu nombre" required>
+        <input type="email" id="login-email" placeholder="Correo electrónico" required>
+        <select id="login-rol">
+          <option value="usuario">Socio (Usuario)</option>
+          <option value="admin">Administrador</option>
+        </select>
+        <button type="submit" class="btn">Entrar / Registrarme</button>
+      </form>
+      <div class="demo-btns">
+        <button type="button" id="demo-user" class="btn" style="background:#222;">Demo Socio</button>
+        <button type="button" id="demo-admin" class="btn" style="background:#b71c1c;">Demo Admin</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script>
+    document.getElementById('form-login').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = document.getElementById('login-nombre').value.trim();
+      var email = document.getElementById('login-email').value.trim();
+      var rol = document.getElementById('login-rol').value;
+      window.PowerGymAuth.setUser({ nombre: nombre, email: email, rol: rol });
+      window.location.href = rol === 'admin' ? 'admin.html' : 'perfil.html';
+    });
+    document.getElementById('demo-user').addEventListener('click', function () {
+      window.PowerGymAuth.setUser({ nombre: 'Eduardo Ayala', email: 'socio@powergym.pe', rol: 'usuario' });
+      window.location.href = 'perfil.html';
+    });
+    document.getElementById('demo-admin').addEventListener('click', function () {
+      window.PowerGymAuth.setUser({ nombre: 'Admin PowerGym', email: 'admin@powergym.pe', rol: 'admin' });
+      window.location.href = 'admin.html';
+    });
+  </script>
+</body>
+</html>

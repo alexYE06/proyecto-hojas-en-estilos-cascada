@@ -1,0 +1,566 @@
+{
+  "nodes": [
+    {
+      "id": "1_css_propio_index_page",
+      "label": "POWER GYM Custom CSS Page (1_css_propio/index.html)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L1-L164",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_index_estilo_css_ref",
+      "label": "Local Stylesheet Reference (css/estilo.css)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L10",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_index_service_gallery",
+      "label": "Custom CSS Service Gallery (.galeria & 4 .tarjeta cards)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L39-L86",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_index_form_suscripcion",
+      "label": "Custom CSS Subscription Form & Regex Email Validation",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L101-L106, L135-L152",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_index_browser_detector",
+      "label": "User-Agent Browser Detector (#navegador)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L131, L153-L161",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Renders a visible browser engine label in the footer as screenshot evidence for Chrome, Firefox, and Edge compatibility (Requirement 8)."
+    },
+    {
+      "id": "2_bootstrap_bootstrap_page",
+      "label": "POWER GYM Bootstrap 5 Page (2_bootstrap/bootstrap.html)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L1-L184",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_bootstrap_cdn",
+      "label": "Bootstrap 5.3.3 CDN (CSS & Bundle JS)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L9-L10, L165-L166",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_bootstrap_navbar",
+      "label": "Bootstrap Collapsible Navbar (#menuPrincipal)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L15-L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_bootstrap_service_grid",
+      "label": "Bootstrap 12-Column Service Grid (col-12 col-md-4 cards)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L56-L111",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_bootstrap_form_suscripcion",
+      "label": "Bootstrap Subscription Form (needs-validation / checkValidity)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L125-L133, L168-L181",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "3_tailwind_tailwind_page",
+      "label": "POWER GYM Tailwind CSS Page (3_tailwind/tailwind.html)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L1-L149",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "3_tailwind_tailwind_cdn",
+      "label": "Tailwind CSS v4 Browser CDN (@tailwindcss/browser@4.3.5)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L9",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "3_tailwind_tailwind_service_grid",
+      "label": "Tailwind Responsive Service Grid (grid-cols-1 md:grid-cols-3)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L44-L83",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "3_tailwind_tailwind_form_suscripcion",
+      "label": "Tailwind Subscription Form & Utility-Class Feedback",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L96-L101, L129-L146",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_page",
+      "label": "POWER GYM Materialize Page (4_materialize/materialize.html)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L1-L221",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_cdn",
+      "label": "Materialize CSS 1.0.0 CDN (CSS & JS)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L9, L189",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_sidenav",
+      "label": "Materialize Mobile Sidenav (#menu-movil)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L14-L32",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_service_grid",
+      "label": "Materialize Service Grid (col s12 m4 cards with modal-trigger)",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L56-L123",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_modal_reserva",
+      "label": "Materialize Reservation Modal (#modal-reserva) & Trigger Handler",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L154-L163, L195-L200",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_form_suscripcion",
+      "label": "Materialize Subscription Form & M.toast Notification",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L140-L147, L202-L217",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_materialize_autoinit",
+      "label": "M.AutoInit() Materialize Component Initializer",
+      "file_type": "code",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L191-L193",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "1_css_propio_index_page",
+      "target": "1_css_propio_index_estilo_css_ref",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_page",
+      "target": "1_css_propio_index_service_gallery",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L39-L86",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_page",
+      "target": "1_css_propio_index_form_suscripcion",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L101-L106, L135-L152",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_page",
+      "target": "1_css_propio_index_browser_detector",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L131, L153-L161",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_page",
+      "target": "2_bootstrap_bootstrap_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L9-L10, L165-L166",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_page",
+      "target": "2_bootstrap_bootstrap_navbar",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L15-L31",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_page",
+      "target": "2_bootstrap_bootstrap_service_grid",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L56-L111",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_page",
+      "target": "2_bootstrap_bootstrap_form_suscripcion",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L125-L133, L168-L181",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_navbar",
+      "target": "2_bootstrap_bootstrap_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L18-L19, L164-L166",
+      "weight": 1.0
+    },
+    {
+      "source": "3_tailwind_tailwind_page",
+      "target": "3_tailwind_tailwind_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "3_tailwind_tailwind_page",
+      "target": "3_tailwind_tailwind_service_grid",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L44-L83",
+      "weight": 1.0
+    },
+    {
+      "source": "3_tailwind_tailwind_page",
+      "target": "3_tailwind_tailwind_form_suscripcion",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L96-L101, L129-L146",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_page",
+      "target": "4_materialize_materialize_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L9, L189",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_page",
+      "target": "4_materialize_materialize_sidenav",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L14-L32",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_page",
+      "target": "4_materialize_materialize_service_grid",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L56-L123",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_page",
+      "target": "4_materialize_materialize_modal_reserva",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L154-L163, L195-L200",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_page",
+      "target": "4_materialize_materialize_form_suscripcion",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L140-L147, L202-L217",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_service_grid",
+      "target": "4_materialize_materialize_modal_reserva",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L74, L88, L102, L116",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_autoinit",
+      "target": "4_materialize_materialize_sidenav",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L26, L192-L193",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_autoinit",
+      "target": "4_materialize_materialize_modal_reserva",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L192-L193",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_autoinit",
+      "target": "4_materialize_materialize_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L189-L193",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_materialize_form_suscripcion",
+      "target": "4_materialize_materialize_cdn",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html",
+      "source_location": "L209, L211, L214",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_form_suscripcion",
+      "target": "3_tailwind_tailwind_form_suscripcion",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L138-L152",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_form_suscripcion",
+      "target": "4_materialize_materialize_form_suscripcion",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L138-L152",
+      "weight": 1.0
+    },
+    {
+      "source": "3_tailwind_tailwind_form_suscripcion",
+      "target": "4_materialize_materialize_form_suscripcion",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L132-L146",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_form_suscripcion",
+      "target": "1_css_propio_index_form_suscripcion",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L171-L181",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_index_service_gallery",
+      "target": "2_bootstrap_bootstrap_service_grid",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html",
+      "source_location": "L44-L84",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_bootstrap_service_grid",
+      "target": "3_tailwind_tailwind_service_grid",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html",
+      "source_location": "L61-L110",
+      "weight": 1.0
+    },
+    {
+      "source": "3_tailwind_tailwind_service_grid",
+      "target": "4_materialize_materialize_service_grid",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html",
+      "source_location": "L48-L82",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "power_gym_four_css_variants",
+      "label": "Four CSS Architecture Implementations of the POWER GYM Landing Page",
+      "nodes": [
+        "1_css_propio_index_page",
+        "2_bootstrap_bootstrap_page",
+        "3_tailwind_tailwind_page",
+        "4_materialize_materialize_page"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html"
+    },
+    {
+      "id": "power_gym_subscription_validators",
+      "label": "Client-Side Email Subscription Validation Across All Four Pages",
+      "nodes": [
+        "1_css_propio_index_form_suscripcion",
+        "2_bootstrap_bootstrap_form_suscripcion",
+        "3_tailwind_tailwind_form_suscripcion",
+        "4_materialize_materialize_form_suscripcion"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\index.html": 164,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\bootstrap.html": 184,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\3_tailwind\\tailwind.html": 149,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\materialize.html": 221
+  }
+}

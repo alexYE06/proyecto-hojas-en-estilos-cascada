@@ -1,0 +1,159 @@
+{
+  "nodes": [
+    {
+      "id": "4_materialize_img_hero_power_gym_hero_banner",
+      "label": "Power Gym Hero Banner (Barbell)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\hero.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_img_hero_power_gym_brand",
+      "label": "Power Gym Visual Brand (TRANSFORMA TU CUERPO)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\hero.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Uses a uniform 800x500 dark gradient (#0a0a0a to #2a0000), diagonal red stripes, red-gradient icons (#ff2b2b to #b30000), and uppercase Oswald/Impact typography to unify the hero and service category cards."
+    },
+    {
+      "id": "4_materialize_img_cardio_cardiovascular_card",
+      "label": "Cardiovascular Training Graphic (Heart and ECG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\cardio.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_img_funcional_funcional_card",
+      "label": "Functional Training Graphic (Kettlebell)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\funcional.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_img_musculacion_musculacion_card",
+      "label": "Musculacion Strength Graphic (Barbell)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\musculacion.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "4_materialize_img_personalizado_personalizado_card",
+      "label": "Personalizado Coaching Graphic (Trainer and Checklist)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\personalizado.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "4_materialize_img_hero_power_gym_hero_banner",
+      "target": "4_materialize_img_hero_power_gym_brand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\hero.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_img_cardio_cardiovascular_card",
+      "target": "4_materialize_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\cardio.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_img_funcional_funcional_card",
+      "target": "4_materialize_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\funcional.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_img_musculacion_musculacion_card",
+      "target": "4_materialize_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\musculacion.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_img_personalizado_personalizado_card",
+      "target": "4_materialize_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\personalizado.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "4_materialize_img_musculacion_musculacion_card",
+      "target": "4_materialize_img_hero_power_gym_hero_banner",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "power_gym_visual_asset_suite",
+      "label": "Power Gym Cohesive Visual Asset Suite",
+      "nodes": [
+        "4_materialize_img_hero_power_gym_hero_banner",
+        "4_materialize_img_cardio_cardiovascular_card",
+        "4_materialize_img_funcional_funcional_card",
+        "4_materialize_img_musculacion_musculacion_card",
+        "4_materialize_img_personalizado_personalizado_card"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\hero.svg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\cardio.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\funcional.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\hero.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\musculacion.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\4_materialize\\img\\personalizado.svg": 6
+  }
+}

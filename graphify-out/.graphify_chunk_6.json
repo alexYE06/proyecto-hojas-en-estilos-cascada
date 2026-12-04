@@ -1,0 +1,347 @@
+{
+  "nodes": [
+    {
+      "id": "2_bootstrap_img_cardio_cardio_illustration",
+      "label": "Cardiovascular Service Illustration (cardio.svg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_cardio_heart_ecg_icon",
+      "label": "Heart and ECG Pulse Vector Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_cardio_cardiovascular_label",
+      "label": "CARDIOVASCULAR Service Category",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_funcional_funcional_illustration",
+      "label": "Functional Training Illustration (funcional.svg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_funcional_kettlebell_icon",
+      "label": "Kettlebell Vector Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_funcional_funcional_label",
+      "label": "FUNCIONAL Service Category",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_hero_hero_banner",
+      "label": "Power Gym Hero Banner (hero.svg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_hero_barbell_graphic",
+      "label": "Hero Loaded Barbell Vector Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_hero_power_gym_brand",
+      "label": "POWER GYM Brand Identity and Slogan (TRANSFORMA TU CUERPO)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_musculacion_musculacion_illustration",
+      "label": "Musculacion Service Illustration (musculacion.svg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_musculacion_barbell_icon",
+      "label": "Musculacion Loaded Barbell Vector Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_musculacion_musculacion_label",
+      "label": "MUSCULACIÓN Service Category",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_personalizado_personalizado_illustration",
+      "label": "Personal Training Illustration (personalizado.svg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_personalizado_trainer_checklist_icon",
+      "label": "Personal Trainer Silhouette and Checklist Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "2_bootstrap_img_personalizado_personalizado_label",
+      "label": "PERSONALIZADO Service Category",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "2_bootstrap_img_cardio_cardio_illustration",
+      "target": "2_bootstrap_img_cardio_heart_ecg_icon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_cardio_cardio_illustration",
+      "target": "2_bootstrap_img_cardio_cardiovascular_label",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_funcional_funcional_illustration",
+      "target": "2_bootstrap_img_funcional_kettlebell_icon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_funcional_funcional_illustration",
+      "target": "2_bootstrap_img_funcional_funcional_label",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_hero_hero_banner",
+      "target": "2_bootstrap_img_hero_barbell_graphic",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_hero_hero_banner",
+      "target": "2_bootstrap_img_hero_power_gym_brand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_musculacion_musculacion_illustration",
+      "target": "2_bootstrap_img_musculacion_barbell_icon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_musculacion_musculacion_illustration",
+      "target": "2_bootstrap_img_musculacion_musculacion_label",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_personalizado_personalizado_illustration",
+      "target": "2_bootstrap_img_personalizado_trainer_checklist_icon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_personalizado_personalizado_illustration",
+      "target": "2_bootstrap_img_personalizado_personalizado_label",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_hero_barbell_graphic",
+      "target": "2_bootstrap_img_musculacion_barbell_icon",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_cardio_cardio_illustration",
+      "target": "2_bootstrap_img_hero_hero_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg",
+      "source_location": "line 1-5",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_funcional_funcional_illustration",
+      "target": "2_bootstrap_img_hero_hero_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg",
+      "source_location": "line 1-5",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_musculacion_musculacion_illustration",
+      "target": "2_bootstrap_img_hero_hero_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg",
+      "source_location": "line 1-5",
+      "weight": 1.0
+    },
+    {
+      "source": "2_bootstrap_img_personalizado_personalizado_illustration",
+      "target": "2_bootstrap_img_hero_hero_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg",
+      "source_location": "line 1-5",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "power_gym_svg_visual_system",
+      "label": "Power Gym Unified SVG Visual System (800x500 Dark-Crimson Theme)",
+      "nodes": [
+        "2_bootstrap_img_hero_hero_banner",
+        "2_bootstrap_img_cardio_cardio_illustration",
+        "2_bootstrap_img_funcional_funcional_illustration",
+        "2_bootstrap_img_musculacion_musculacion_illustration",
+        "2_bootstrap_img_personalizado_personalizado_illustration"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\cardio.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\funcional.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\hero.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\musculacion.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\2_bootstrap\\img\\personalizado.svg": 6
+  }
+}

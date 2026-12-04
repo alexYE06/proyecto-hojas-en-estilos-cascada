@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POWER GYM: Transforma tu cuerpo, fortalece tu mente.">
+  <title>POWER GYM | Materialize</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/css/materialize.min.css">
+</head>
+<body class="black white-text">
+
+
+  <nav class="black z-depth-3">
+    <div class="nav-wrapper container">
+      <a href="#inicio" class="brand-logo">POWER<span class="red-text text-accent-3">GYM</span></a>
+      <a href="#" data-target="menu-movil" class="sidenav-trigger right white-text" aria-label="Abrir menú">☰</a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#" data-target="drawer-reservas" class="sidenav-trigger show-on-large red-text text-accent-3" aria-label="Abrir reservas">☰</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <ul class="sidenav grey darken-4" id="menu-movil">
+    <li><a class="white-text" href="#inicio">Inicio</a></li>
+    <li><a class="white-text" href="#servicios">Servicios</a></li>
+    <li><a class="white-text" href="#horarios">Horarios</a></li>
+    <li><a class="white-text" href="#contacto">Contacto</a></li>
+  </ul>
+
+
+  <header id="inicio" class="section black">
+    <div class="container">
+      <div class="row valign-wrapper">
+        <div class="col s12 m6 center-align">
+          <h2>Bienvenido a <span class="red-text text-accent-3">POWER GYM</span></h2>
+          <p class="flow-text grey-text text-lighten-2">Transforma tu cuerpo, fortalece tu mente. Entrena con equipos modernos y entrenadores certificados en el corazón de Lima.</p>
+          <a href="#servicios" class="btn-large waves-effect waves-light red accent-4 z-depth-3">Conoce nuestros servicios</a>
+        </div>
+        <div class="col s12 m6">
+          <img src="img/hero.svg" class="responsive-img z-depth-4" alt="Mancuerna de POWER GYM" width="800" height="500">
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="card-panel red darken-3 white-text center-align z-depth-2">
+    🔥 <strong>Promoción de verano:</strong> 20% de descuento en tu primera mensualidad. ¡Inscríbete hasta el 31 de enero!
+  </div>
+
+
+  <section id="servicios" class="section">
+    <div class="container">
+      <h4 class="center-align">NUESTROS <span class="red-text text-accent-3">SERVICIOS</span></h4>
+      <p class="center-align grey-text">Elige el entrenamiento que mejor se adapta a tus objetivos.</p>
+
+
+      <div class="row">
+
+        <div class="col s12 m4">
+
+          <div class="card grey darken-4 z-depth-3">
+            <div class="card-image"><img class="responsive-img" src="img/musculacion.svg" alt="Musculación en POWER GYM" width="800" height="500"></div>
+            <div class="card-content white-text">
+              <span class="card-title">Musculación</span>
+              <p>Zona de pesas libres y máquinas guiadas para ganar fuerza y masa muscular con rutinas progresivas.</p>
+              <h5 class="red-text text-accent-2">S/ 89 <small class="grey-text">/ mes</small></h5>
+            </div>
+            <div class="card-action">
+              <a href="#modal-reserva" data-servicio="Musculación" class="btn waves-effect waves-light red accent-4 z-depth-2 modal-trigger">Reservar clase</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-3">
+            <div class="card-image"><img class="responsive-img" src="img/cardio.svg" alt="Entrenamiento cardiovascular en POWER GYM" width="800" height="500"></div>
+            <div class="card-content white-text">
+              <span class="card-title">Entrenamiento cardiovascular</span>
+              <p>Cintas, bicicletas y elípticas con control de ritmo cardíaco para mejorar tu resistencia y quemar grasa.</p>
+              <h5 class="red-text text-accent-2">S/ 79 <small class="grey-text">/ mes</small></h5>
+            </div>
+            <div class="card-action">
+              <a href="#modal-reserva" data-servicio="Entrenamiento cardiovascular" class="btn waves-effect waves-light red accent-4 z-depth-2 modal-trigger">Reservar clase</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-3">
+            <div class="card-image"><img class="responsive-img" src="img/funcional.svg" alt="Entrenamiento funcional en POWER GYM" width="800" height="500"></div>
+            <div class="card-content white-text">
+              <span class="card-title">Entrenamiento funcional</span>
+              <p>Circuitos grupales de alta intensidad con kettlebells, TRX y peso corporal para moverte mejor cada día.</p>
+              <h5 class="red-text text-accent-2">S/ 99 <small class="grey-text">/ mes</small></h5>
+            </div>
+            <div class="card-action">
+              <a href="#modal-reserva" data-servicio="Entrenamiento funcional" class="btn waves-effect waves-light red accent-4 z-depth-2 modal-trigger">Reservar clase</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-3">
+            <div class="card-image"><img class="responsive-img" src="img/personalizado.svg" alt="Entrenamiento personalizado en POWER GYM" width="800" height="500"></div>
+            <div class="card-content white-text">
+              <span class="card-title">Entrenamiento personalizado</span>
+              <p>Plan individual diseñado por un entrenador certificado, con evaluación inicial y seguimiento semanal.</p>
+              <h5 class="red-text text-accent-2">S/ 199 <small class="grey-text">/ mes</small></h5>
+            </div>
+            <div class="card-action">
+              <a href="#modal-reserva" data-servicio="Entrenamiento personalizado" class="btn waves-effect waves-light red accent-4 z-depth-2 modal-trigger">Reservar clase</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="horarios" class="section grey darken-4">
+    <div class="container center-align">
+      <h4>NUESTROS <span class="red-text text-accent-3">HORARIOS</span></h4>
+      <p class="grey-text text-lighten-1">Lunes a viernes: 5:00 a. m. – 11:00 p. m.<br>Sábados: 6:00 a. m. – 8:00 p. m.<br>Domingos y feriados: 8:00 a. m. – 2:00 p. m.</p>
+    </div>
+  </section>
+
+
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m8 offset-m2 l6 offset-l3">
+          <h4 class="center-align">SUSCRÍBETE Y <span class="red-text text-accent-3">EMPIEZA HOY</span></h4>
+          <p class="center-align grey-text">Déjanos tu correo y te enviaremos la promoción y los horarios de clases.</p>
+          <form id="form-suscripcion" novalidate>
+            <div class="input-field">
+              <input id="correo" type="email" class="validate white-text" required>
+              <label for="correo">Correo electrónico</label>
+              <span class="helper-text" data-error="Ingresa un correo válido (nombre@dominio.com)" data-success="Correo válido"></span>
+            </div>
+            <button type="submit" class="btn-large waves-effect waves-light red accent-4 z-depth-2">Quiero suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div id="modal-reserva" class="modal grey darken-4">
+    <div class="modal-content white-text">
+      <h5 id="modal-titulo">Reservar clase</h5>
+      <p>¡Excelente elección! Un entrenador de POWER GYM te contactará para confirmar tu clase de prueba. También puedes escribirnos a <strong>contacto@powergym.pe</strong> o llamarnos al <strong>(01) 555-0123</strong>.</p>
+    </div>
+    <div class="modal-footer grey darken-4">
+      <a href="#contacto" class="modal-close waves-effect waves-light btn-flat red-text text-accent-2">Dejar mi correo</a>
+      <a href="#!" class="modal-close waves-effect waves-light btn-flat white-text">Cerrar</a>
+    </div>
+  </div>
+
+
+  <footer class="page-footer black">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m4">
+          <h6 class="white-text">POWER GYM</h6>
+          <p class="grey-text text-lighten-1">Transforma tu cuerpo, fortalece tu mente.</p>
+        </div>
+        <div class="col s12 m4">
+          <h6 class="white-text">Contacto</h6>
+          <p class="grey-text text-lighten-1">Av. Arequipa 1234, Lince, Lima, Perú<br>Teléfono: (01) 555-0123<br>contacto@powergym.pe</p>
+        </div>
+        <div class="col s12 m4">
+          <h6 class="white-text">Horarios</h6>
+          <p class="grey-text text-lighten-1">Lun–Vie: 5:00 a. m. – 11:00 p. m.<br>Sáb: 6:00 a. m. – 8:00 p. m.<br>Dom: 8:00 a. m. – 2:00 p. m.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="container center-align">© 2026 POWER GYM · Proyecto académico (negocio ficticio)</div>
+    </div>
+  </footer>
+
+
+  <div class="sidenav grey darken-4 white-text" id="drawer-reservas" style="padding: 20px; width: 340px;">
+    <h5 class="red-text text-accent-3" style="margin-top: 0;">POWER GYM</h5>
+    <p id="drawer-user-info" class="grey-text" style="font-size: 13px; margin-bottom: 12px;"></p>
+    <a href="imc.html" class="btn red darken-4 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">Calcular tu IMC →</a>
+    <a href="login.html" id="link-login" class="btn grey darken-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">Iniciar Sesión / Registro</a>
+    <a href="perfil.html" id="link-perfil" class="btn grey darken-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px; display: none;">Mi Perfil</a>
+    <a href="admin.html" id="link-admin" class="btn red accent-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px; display: none;">Panel Admin</a>
+    <button type="button" id="btn-tema" class="btn grey darken-2 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">☀️ Modo Claro</button>
+    <button type="button" id="btn-logout" class="btn grey darken-1 waves-effect waves-light" style="width: 100%; display: none;">Cerrar Sesión</button>
+  </div>
+        <p id="imc-consejo" class="grey-text text-lighten-2" style="font-size: 13px; margin: 8px 0 0;"></p>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="btn-arriba" class="btn-floating btn-large red accent-3" style="position: fixed; bottom: 24px; right: 24px; display: none; z-index: 900;" aria-label="Volver arriba">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/js/materialize.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/reservas.js"></script>
+  <script src="js/imc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

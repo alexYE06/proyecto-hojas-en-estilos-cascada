@@ -1,0 +1,220 @@
+{
+  "nodes": [
+    {
+      "id": "1_css_propio_img_cardio_cardiovascular_svg",
+      "label": "Cardiovascular SVG Illustration",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\cardio.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_funcional_funcional_svg",
+      "label": "Funcional Kettlebell SVG Illustration",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\funcional.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_hero_power_gym_hero_svg",
+      "label": "Power Gym Hero Barbell SVG Banner",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_hero_power_gym_brand",
+      "label": "Power Gym Brand Identity",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "label": "Dark-to-Crimson 800x500 SVG Visual System",
+      "file_type": "rationale",
+      "rationale": "All five SVGs share an 800x500 viewBox, #0a0a0a-to-#2a0000 diagonal gradient background, #ff2b2b-to-#b30000 foreground gradient, translucent diagonal stripe overlay, and bold condensed Oswald/Impact uppercase labels for visual consistency across the 1_css_propio site.",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_musculacion_musculacion_svg",
+      "label": "Musculacion Barbell SVG Illustration",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\musculacion.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "1_css_propio_img_personalizado_personalizado_svg",
+      "label": "Personalizado Coaching SVG Illustration",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\personalizado.svg",
+      "source_location": "lines 1-6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "1_css_propio_img_hero_power_gym_hero_svg",
+      "target": "1_css_propio_img_hero_power_gym_brand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_musculacion_musculacion_svg",
+      "target": "1_css_propio_img_hero_power_gym_hero_svg",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_hero_power_gym_hero_svg",
+      "target": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_cardio_cardiovascular_svg",
+      "target": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\cardio.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_funcional_funcional_svg",
+      "target": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\funcional.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_musculacion_musculacion_svg",
+      "target": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\musculacion.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_personalizado_personalizado_svg",
+      "target": "1_css_propio_img_hero_dark_crimson_visual_system",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\personalizado.svg",
+      "source_location": "lines 1-6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_cardio_cardiovascular_svg",
+      "target": "1_css_propio_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\cardio.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_funcional_funcional_svg",
+      "target": "1_css_propio_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\funcional.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_musculacion_musculacion_svg",
+      "target": "1_css_propio_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\musculacion.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    },
+    {
+      "source": "1_css_propio_img_personalizado_personalizado_svg",
+      "target": "1_css_propio_img_hero_power_gym_brand",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\personalizado.svg",
+      "source_location": "line 6",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "1_css_propio_img_power_gym_svg_suite",
+      "label": "Power Gym 1_css_propio SVG Illustration Suite",
+      "nodes": [
+        "1_css_propio_img_hero_power_gym_hero_svg",
+        "1_css_propio_img_cardio_cardiovascular_svg",
+        "1_css_propio_img_funcional_funcional_svg",
+        "1_css_propio_img_musculacion_musculacion_svg",
+        "1_css_propio_img_personalizado_personalizado_svg"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\cardio.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\funcional.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\hero.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\musculacion.svg": 6,
+    "C:\\Users\\ELI CORAZON\\Downloads\\Cascada_ProyectoFinal\\AyalaEduardo_Proyecto\\1_css_propio\\img\\personalizado.svg": 6
+  }
+}

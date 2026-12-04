@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#2a0000"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2b2b"/><stop offset="1" stop-color="#b30000"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<g opacity=".12" stroke="#ff2b2b" stroke-width="30"><line x1="-50" y1="520" x2="350" y2="-20"/><line x1="150" y1="540" x2="550" y2="0"/><line x1="350" y1="560" x2="750" y2="20"/><line x1="550" y1="580" x2="950" y2="40"/></g>
+<path d="M400 340 C190 210 250 90 340 120 C375 132 392 158 400 175 C408 158 425 132 460 120 C550 90 610 210 400 340Z" fill="url(#r)" stroke="#fff" stroke-opacity=".3" stroke-width="3"/><polyline points="90,250 280,250 320,250 350,170 390,330 430,210 465,270 500,250 710,250" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><text x="400" y="450" font-family="Oswald,Impact,Arial Narrow,sans-serif" font-size="46" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="3">CARDIOVASCULAR</text></svg>

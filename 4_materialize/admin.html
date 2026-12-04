@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Panel Admin</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/drawer.css">
+  <style>
+    .admin-box { max-width: 900px; margin: 40px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="materialize.html" class="logo">POWER<span>GYM</span></a>
+    <nav><ul class="menu"><li><a href="materialize.html">← Volver al inicio</a></li></ul></nav>
+  </header>
+
+  <main style="padding: 0 20px;">
+    <div class="admin-box">
+      <h1 style="margin-top:0; text-transform:uppercase;">Panel <span style="color:#e53935;">Administrador</span></h1>
+      <p style="color:#aaa;">Administra planes del gimnasio (guardados en localStorage).</p>
+      <form class="drawer-form" id="form-plan" style="max-width:460px;">
+        <input type="text" id="plan-nombre" placeholder="Nombre del plan (ej. Plan Black)" required>
+        <input type="text" id="plan-precio" placeholder="Precio (ej. S/ 149 / mes)" required>
+        <button type="submit" class="btn">Agregar Plan</button>
+      </form>
+      <ul class="drawer-lista" id="lista-planes"></ul>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script>
+    var u = window.PowerGymAuth.getUser();
+    if (!u || u.rol !== 'admin') window.location.href = 'login.html';
+
+    var KEY = 'powergym_planes';
+    function getPlanes() {
+      try { return JSON.parse(localStorage.getItem(KEY)) || [{ nombre: 'Plan Básico', precio: 'S/ 89 / mes' }, { nombre: 'Plan Pro', precio: 'S/ 129 / mes' }]; }
+      catch (e) { return []; }
+    }
+    function renderPlanes() {
+      var ul = document.getElementById('lista-planes');
+      ul.innerHTML = '';
+      getPlanes().forEach(function (p, i) {
+        var li = document.createElement('li');
+        li.className = 'drawer-item';
+        li.innerHTML = '<div><strong>' + p.nombre + '</strong><br>' + p.precio + '</div>';
+        var b = document.createElement('button');
+        b.className = 'btn-eliminar';
+        b.textContent = '✕';
+        b.onclick = function () {
+          var arr = getPlanes();
+          arr.splice(i, 1);
+          localStorage.setItem(KEY, JSON.stringify(arr));
+          renderPlanes();
+        };
+        li.appendChild(b);
+        ul.appendChild(li);
+      });
+    }
+    document.getElementById('form-plan').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var arr = getPlanes();
+      arr.push({ nombre: document.getElementById('plan-nombre').value.trim(), precio: document.getElementById('plan-precio').value.trim() });
+      localStorage.setItem(KEY, JSON.stringify(arr));
+      this.reset();
+      renderPlanes();
+    });
+    renderPlanes();
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Calcular tu IMC</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/drawer.css">
+  <style>
+    .imc-page { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+    .imc-card { background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; box-shadow: 0 12px 30px rgba(0,0,0,0.6); }
+    .imc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
+    .dash-stat { background: #1c1c1c; border-left: 4px solid #e53935; padding: 16px; border-radius: 10px; }
+    .dash-stat h4 { margin: 0 0 6px; font-size: 13px; color: #aaaaaa; text-transform: uppercase; }
+    .dash-stat p { margin: 0; font-size: 17px; font-weight: 700; color: #ffffff; }
+    #imc-dashboard { display: none; margin-top: 28px; animation: fadeSlideUp 0.4s ease forwards; }
+    #imc-dashboard.visible { display: block; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">POWER<span>GYM</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">← Volver al inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="imc-page">
+    <div class="imc-card">
+      <h1 style="margin-top: 0; text-transform: uppercase;">Dashboard <span style="color:#e53935;">IMC</span></h1>
+      <p style="color:#bbbbbb;">Calcula tu Índice de Masa Corporal y recibe un plan de entrenamiento recomendado.</p>
+      <form class="drawer-form" id="form-imc" style="max-width: 480px;">
+        <input type="number" id="imc-peso" placeholder="Peso (kg) ej. 72" min="20" max="300" step="0.1" required>
+        <input type="number" id="imc-altura" placeholder="Altura (cm) ej. 175" min="100" max="250" step="1" required>
+        <select id="imc-objetivo">
+          <option value="salud">Objetivo: Salud general</option>
+          <option value="fuerza">Objetivo: Ganar fuerza / músculo</option>
+          <option value="grasa">Objetivo: Bajar porcentaje de grasa</option>
+        </select>
+        <button type="submit" class="btn">Calcular y ver resumen</button>
+      </form>
+
+      <section id="imc-dashboard">
+        <div class="imc-valor-row">
+          <span class="imc-numero" id="imc-numero">0.0</span>
+          <span class="imc-badge" id="imc-badge">-</span>
+        </div>
+        <div class="imc-barra-bg">
+          <div class="imc-barra-fill" id="imc-barra-fill"></div>
+        </div>
+        <div class="imc-grid">
+          <div class="dash-stat">
+            <h4>Entrenamiento recomendado</h4>
+            <p id="dash-entrenamiento">-</p>
+          </div>
+          <div class="dash-stat">
+            <h4>Frecuencia en el gym</h4>
+            <p id="dash-frecuencia">-</p>
+          </div>
+          <div class="dash-stat">
+            <h4>Duración por sesión</h4>
+            <p id="dash-duracion">-</p>
+          </div>
+        </div>
+        <p class="imc-consejo" id="imc-consejo" style="margin-top: 18px;"></p>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/imc.js"></script>
+</body>
+</html>
