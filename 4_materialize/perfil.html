@@ -3,48 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>POWER GYM | Mi Perfil</title>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/drawer.css">
-  <style>
-    .perfil-box { max-width: 720px; margin: 40px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
-    .perfil-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 20px 0; }
-    .perfil-stat { background: #1c1c1c; border-left: 4px solid #e53935; padding: 14px; border-radius: 8px; }
-  </style>
+  <title>POWER GYM | Mi perfil</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/css/materialize.min.css">
 </head>
-<body>
-  <header class="navbar">
-    <a href="materialize.html" class="logo">POWER<span>GYM</span></a>
-    <nav><ul class="menu"><li><a href="materialize.html">← Volver al inicio</a></li></ul></nav>
-  </header>
+<body class="black white-text" data-requiere="usuario">
+  <nav class="black z-depth-2" aria-label="Navegación principal">
+    <div class="nav-wrapper container">
+      <a href="materialize.html" class="brand-logo white-text">POWER<span class="red-text text-accent-2">GYM</span></a>
+      <a href="#menu-gimnasio" data-target="menu-gimnasio" class="sidenav-trigger show-on-large right btn-flat white-text waves-effect" aria-label="Abrir menú" aria-controls="menu-gimnasio" aria-expanded="false">
+        <i class="material-icons" aria-hidden="true">☰</i>
+      </a>
+    </div>
+  </nav>
 
-  <main style="padding: 0 20px;">
-    <div class="perfil-box">
-      <h1 style="margin-top:0; text-transform:uppercase;">Mi <span style="color:#e53935;">Perfil</span></h1>
-      <div class="perfil-grid">
-        <div class="perfil-stat"><small style="color:#aaa;">SOCIO</small><p id="p-nombre" style="margin:4px 0 0; font-weight:700;">-</p></div>
-        <div class="perfil-stat"><small style="color:#aaa;">CORREO</small><p id="p-email" style="margin:4px 0 0; font-weight:700;">-</p></div>
-        <div class="perfil-stat"><small style="color:#aaa;">MEMBRESÍA</small><p style="margin:4px 0 0; font-weight:700; color:#66bb6a;">Activa · Plan Pro</p></div>
-      </div>
-      <div style="display:flex; gap:12px; flex-wrap:wrap;">
-        <a href="imc.html" class="btn">Calcular mi IMC</a>
-        <button type="button" id="btn-salir" class="btn" style="background:#333;">Cerrar Sesión</button>
+  <main class="container section" hidden>
+    <div class="row">
+      <div class="col s12 m10 offset-m1 l8 offset-l2">
+        <div class="card grey darken-4 z-depth-3">
+          <div class="card-content">
+            <h1 class="card-title">Mi perfil</h1>
+            <ul class="collection">
+              <li class="collection-item grey darken-3"><strong>Socio</strong><br><span id="p-nombre"></span></li>
+              <li class="collection-item grey darken-3"><strong>Correo electrónico</strong><br><span id="p-email" class="truncate"></span></li>
+              <li class="collection-item grey darken-3"><strong>Membresía</strong><br>Activa · Plan Pro</li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <a href="imc.html" class="btn red darken-4 white-text waves-effect waves-light">Calcular mi IMC</a>
+            <button type="button" id="btn-salir" class="btn-flat white-text waves-effect">Cerrar sesión</button>
+          </div>
+        </div>
       </div>
     </div>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/js/materialize.min.js"></script>
   <script src="js/auth.js"></script>
-  <script>
-    var u = window.PowerGymAuth.getUser();
-    if (!u) window.location.href = 'login.html';
-    else {
-      document.getElementById('p-nombre').textContent = u.nombre;
-      document.getElementById('p-email').textContent = u.email;
-    }
-    document.getElementById('btn-salir').addEventListener('click', function () {
-      window.PowerGymAuth.setUser(null);
-      window.location.href = 'materialize.html';
-    });
-  </script>
+  <script src="js/app.js"></script>
+  <script src="js/cuenta.js"></script>
 </body>
 </html>

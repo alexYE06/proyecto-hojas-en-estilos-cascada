@@ -11,27 +11,20 @@
 <body class="black white-text">
 
 
-  <nav class="black z-depth-3">
+  <nav class="black z-depth-3" aria-label="Navegación principal">
     <div class="nav-wrapper container">
-      <a href="#inicio" class="brand-logo">POWER<span class="red-text text-accent-3">GYM</span></a>
-      <a href="#" data-target="menu-movil" class="sidenav-trigger right white-text" aria-label="Abrir menú">☰</a>
+      <a href="#inicio" class="brand-logo white-text">POWER<span class="red-text text-accent-3">GYM</span></a>
+      <a href="#menu-gimnasio" data-target="menu-gimnasio" class="sidenav-trigger show-on-large right btn-flat white-text waves-effect" aria-label="Abrir menú" aria-controls="menu-gimnasio" aria-expanded="false">
+        <i class="material-icons" aria-hidden="true">☰</i>
+      </a>
       <ul class="right hide-on-med-and-down">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#horarios">Horarios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-        <li><a href="#" data-target="drawer-reservas" class="sidenav-trigger show-on-large red-text text-accent-3" aria-label="Abrir reservas">☰</a></li>
+        <li><a href="#inicio" class="white-text">Inicio</a></li>
+        <li><a href="#servicios" class="white-text">Servicios</a></li>
+        <li><a href="#horarios" class="white-text">Horarios</a></li>
+        <li><a href="#contacto" class="white-text">Contacto</a></li>
       </ul>
     </div>
   </nav>
-
-  <ul class="sidenav grey darken-4" id="menu-movil">
-    <li><a class="white-text" href="#inicio">Inicio</a></li>
-    <li><a class="white-text" href="#servicios">Servicios</a></li>
-    <li><a class="white-text" href="#horarios">Horarios</a></li>
-    <li><a class="white-text" href="#contacto">Contacto</a></li>
-  </ul>
-
 
   <header id="inicio" class="section black">
     <div class="container">
@@ -132,6 +125,63 @@
   </section>
 
 
+  <section id="testimonios" class="section" aria-labelledby="titulo-testimonios">
+    <div class="container">
+      <h4 id="titulo-testimonios" class="center-align">TESTIMONIOS</h4>
+      <p class="center-align grey-text text-lighten-1">Experiencias ficticias para la demostración de POWER GYM.</p>
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-2">
+            <div class="card-content">
+              <h5 class="card-title">Mariana</h5>
+              <blockquote>Empecé con funcional dos veces por semana y ahora tengo una rutina que puedo mantener.</blockquote>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-2">
+            <div class="card-content">
+              <h5 class="card-title">Luis</h5>
+              <blockquote>Aprendí a usar las máquinas con ayuda del entrenador y fui subiendo el peso poco a poco.</blockquote>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card grey darken-4 z-depth-2">
+            <div class="card-content">
+              <h5 class="card-title">Paola</h5>
+              <blockquote>Los horarios de la mañana me permiten entrenar antes de trabajar.</blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section" aria-labelledby="titulo-faq">
+    <div class="container">
+      <h4 id="titulo-faq" class="center-align">PREGUNTAS FRECUENTES</h4>
+      <ul class="collapsible no-autoinit z-depth-2">
+        <li class="active">
+          <div class="collapsible-header grey darken-4 waves-effect" role="button" aria-controls="faq-reserva">¿Cómo solicito una clase de prueba?</div>
+          <div class="collapsible-body grey darken-3" id="faq-reserva">Elige un servicio y pulsa «Reservar clase». La ventana muestra cómo contactar al gimnasio para coordinar tu clase.</div>
+        </li>
+        <li>
+          <div class="collapsible-header grey darken-4 waves-effect" role="button" aria-controls="faq-horarios">¿Cuáles son los horarios de atención?</div>
+          <div class="collapsible-body grey darken-3" id="faq-horarios">De lunes a viernes, de 5:00 a. m. a 11:00 p. m. Los sábados, de 6:00 a. m. a 8:00 p. m. Los domingos y feriados, de 8:00 a. m. a 2:00 p. m.</div>
+        </li>
+        <li>
+          <div class="collapsible-header grey darken-4 waves-effect" role="button" aria-controls="faq-nutricion">¿Qué calcula la herramienta de nutrición?</div>
+          <div class="collapsible-body grey darken-3" id="faq-nutricion">Estima el gasto en reposo, las calorías diarias por objetivo y los gramos de proteína, carbohidratos y grasa. Abre la <a class="red-text text-accent-2" href="nutricion.html">calculadora de nutrición</a> para ver tu estimación.</div>
+        </li>
+        <li>
+          <div class="collapsible-header grey darken-4 waves-effect" role="button" aria-controls="faq-perfil">¿Cómo accedo a mi perfil?</div>
+          <div class="collapsible-body grey darken-3" id="faq-perfil">En <a class="red-text text-accent-2" href="login.html">Iniciar sesión</a>, selecciona «Socio» o pulsa «Demo socio». Desde tu perfil puedes abrir la calculadora de IMC.</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section id="contacto" class="section">
     <div class="container">
       <div class="row">
@@ -187,22 +237,9 @@
   </footer>
 
 
-  <div class="sidenav grey darken-4 white-text" id="drawer-reservas" style="padding: 20px; width: 340px;">
-    <h5 class="red-text text-accent-3" style="margin-top: 0;">POWER GYM</h5>
-    <p id="drawer-user-info" class="grey-text" style="font-size: 13px; margin-bottom: 12px;"></p>
-    <a href="imc.html" class="btn red darken-4 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">Calcular tu IMC →</a>
-    <a href="login.html" id="link-login" class="btn grey darken-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">Iniciar Sesión / Registro</a>
-    <a href="perfil.html" id="link-perfil" class="btn grey darken-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px; display: none;">Mi Perfil</a>
-    <a href="admin.html" id="link-admin" class="btn red accent-3 waves-effect waves-light" style="width: 100%; margin-bottom: 10px; display: none;">Panel Admin</a>
-    <button type="button" id="btn-tema" class="btn grey darken-2 waves-effect waves-light" style="width: 100%; margin-bottom: 10px;">☀️ Modo Claro</button>
-    <button type="button" id="btn-logout" class="btn grey darken-1 waves-effect waves-light" style="width: 100%; display: none;">Cerrar Sesión</button>
+  <div class="fixed-action-btn no-autoinit hide">
+    <button type="button" id="btn-arriba" class="btn-floating btn-large red darken-4 waves-effect waves-light" aria-label="Volver arriba">↑</button>
   </div>
-        <p id="imc-consejo" class="grey-text text-lighten-2" style="font-size: 13px; margin: 8px 0 0;"></p>
-      </div>
-    </div>
-  </div>
-
-  <button type="button" id="btn-arriba" class="btn-floating btn-large red accent-3" style="position: fixed; bottom: 24px; right: 24px; display: none; z-index: 900;" aria-label="Volver arriba">↑</button>
 
   <script src="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/js/materialize.min.js"></script>
   <script src="js/auth.js"></script>

@@ -3,71 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>POWER GYM | Panel Admin</title>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/drawer.css">
-  <style>
-    .admin-box { max-width: 900px; margin: 40px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
-  </style>
+  <title>POWER GYM | Panel de administración</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/css/materialize.min.css">
 </head>
-<body>
-  <header class="navbar">
-    <a href="materialize.html" class="logo">POWER<span>GYM</span></a>
-    <nav><ul class="menu"><li><a href="materialize.html">← Volver al inicio</a></li></ul></nav>
-  </header>
+<body class="black white-text" data-requiere="admin">
+  <nav class="black z-depth-2" aria-label="Navegación principal">
+    <div class="nav-wrapper container">
+      <a href="materialize.html" class="brand-logo white-text">POWER<span class="red-text text-accent-2">GYM</span></a>
+      <a href="#menu-gimnasio" data-target="menu-gimnasio" class="sidenav-trigger show-on-large right btn-flat white-text waves-effect" aria-label="Abrir menú" aria-controls="menu-gimnasio" aria-expanded="false">
+        <i class="material-icons" aria-hidden="true">☰</i>
+      </a>
+    </div>
+  </nav>
 
-  <main style="padding: 0 20px;">
-    <div class="admin-box">
-      <h1 style="margin-top:0; text-transform:uppercase;">Panel <span style="color:#e53935;">Administrador</span></h1>
-      <p style="color:#aaa;">Administra planes del gimnasio (guardados en localStorage).</p>
-      <form class="drawer-form" id="form-plan" style="max-width:460px;">
-        <input type="text" id="plan-nombre" placeholder="Nombre del plan (ej. Plan Black)" required>
-        <input type="text" id="plan-precio" placeholder="Precio (ej. S/ 149 / mes)" required>
-        <button type="submit" class="btn">Agregar Plan</button>
-      </form>
-      <ul class="drawer-lista" id="lista-planes"></ul>
+  <main class="container section" hidden>
+    <div class="row">
+      <div class="col s12 l10 offset-l1">
+        <div class="card grey darken-4 z-depth-3">
+          <div class="card-content">
+            <h1 class="card-title">Panel de administración</h1>
+            <p class="grey-text text-lighten-2">Agrega o elimina planes del gimnasio. Los cambios se guardan en este navegador.</p>
+            <form id="form-plan" class="row section">
+              <div class="input-field col s12 m6">
+                <input type="text" id="plan-nombre" name="nombre" class="white-text validate" required>
+                <label for="plan-nombre" class="grey-text text-lighten-2">Nombre del plan</label>
+              </div>
+              <div class="input-field col s12 m6">
+                <input type="text" id="plan-precio" name="precio" class="white-text validate" required>
+                <label for="plan-precio" class="grey-text text-lighten-2">Precio (ej. S/ 149 / mes)</label>
+              </div>
+              <div class="col s12">
+                <button type="submit" class="btn red darken-4 waves-effect waves-light">Agregar plan</button>
+              </div>
+            </form>
+            <h2 class="card-title" id="titulo-planes">Planes registrados</h2>
+            <ul class="collection" id="lista-planes" aria-labelledby="titulo-planes"></ul>
+          </div>
+        </div>
+      </div>
     </div>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/js/materialize.min.js"></script>
   <script src="js/auth.js"></script>
-  <script>
-    var u = window.PowerGymAuth.getUser();
-    if (!u || u.rol !== 'admin') window.location.href = 'login.html';
-
-    var KEY = 'powergym_planes';
-    function getPlanes() {
-      try { return JSON.parse(localStorage.getItem(KEY)) || [{ nombre: 'Plan Básico', precio: 'S/ 89 / mes' }, { nombre: 'Plan Pro', precio: 'S/ 129 / mes' }]; }
-      catch (e) { return []; }
-    }
-    function renderPlanes() {
-      var ul = document.getElementById('lista-planes');
-      ul.innerHTML = '';
-      getPlanes().forEach(function (p, i) {
-        var li = document.createElement('li');
-        li.className = 'drawer-item';
-        li.innerHTML = '<div><strong>' + p.nombre + '</strong><br>' + p.precio + '</div>';
-        var b = document.createElement('button');
-        b.className = 'btn-eliminar';
-        b.textContent = '✕';
-        b.onclick = function () {
-          var arr = getPlanes();
-          arr.splice(i, 1);
-          localStorage.setItem(KEY, JSON.stringify(arr));
-          renderPlanes();
-        };
-        li.appendChild(b);
-        ul.appendChild(li);
-      });
-    }
-    document.getElementById('form-plan').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var arr = getPlanes();
-      arr.push({ nombre: document.getElementById('plan-nombre').value.trim(), precio: document.getElementById('plan-precio').value.trim() });
-      localStorage.setItem(KEY, JSON.stringify(arr));
-      this.reset();
-      renderPlanes();
-    });
-    renderPlanes();
-  </script>
+  <script src="js/app.js"></script>
+  <script src="js/cuenta.js"></script>
 </body>
 </html>

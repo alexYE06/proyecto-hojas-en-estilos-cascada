@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POWER GYM | Nutrición</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/css/materialize.min.css">
+</head>
+<body class="black white-text">
+  <nav class="black z-depth-2" aria-label="Navegación principal">
+    <div class="nav-wrapper container">
+      <a href="materialize.html" class="brand-logo white-text">POWER<span class="red-text text-accent-2">GYM</span></a>
+      <a href="#menu-gimnasio" data-target="menu-gimnasio" class="sidenav-trigger show-on-large right btn-flat white-text waves-effect" aria-label="Abrir menú" aria-controls="menu-gimnasio" aria-expanded="false">
+        <i class="material-icons" aria-hidden="true">☰</i>
+      </a>
+    </div>
+  </nav>
+
+  <main class="container section">
+    <div class="card grey darken-4 z-depth-3">
+      <div class="card-content">
+        <h1 class="card-title">Calculadora de nutrición</h1>
+        <p class="grey-text text-lighten-2">Estima tu gasto en reposo, tus calorías diarias y la distribución de macronutrientes según tu objetivo.</p>
+        <form id="form-nutricion" class="row section">
+          <div class="input-field col s12 m4">
+            <input id="nutri-edad" name="edad" type="number" min="18" max="100" step="1" class="white-text validate" required>
+            <label for="nutri-edad" class="grey-text text-lighten-2">Edad (años)</label>
+          </div>
+          <div class="input-field col s12 m4">
+            <input id="nutri-peso" name="peso" type="number" min="30" max="300" step="0.1" class="white-text validate" required>
+            <label for="nutri-peso" class="grey-text text-lighten-2">Peso (kg)</label>
+          </div>
+          <div class="input-field col s12 m4">
+            <input id="nutri-altura" name="altura" type="number" min="100" max="250" step="0.1" class="white-text validate" required>
+            <label for="nutri-altura" class="grey-text text-lighten-2">Estatura (cm)</label>
+          </div>
+          <div class="col s12 m4 section">
+            <label for="nutri-sexo" class="grey-text text-lighten-2">Sexo para la ecuación</label>
+            <select id="nutri-sexo" name="sexo" class="browser-default grey darken-3 white-text" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="femenino">Femenino</option>
+              <option value="masculino">Masculino</option>
+            </select>
+          </div>
+          <div class="col s12 m4 section">
+            <label for="nutri-actividad" class="grey-text text-lighten-2">Nivel de actividad</label>
+            <select id="nutri-actividad" name="actividad" class="browser-default grey darken-3 white-text" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="1.2">Sedentaria · poco o ningún ejercicio</option>
+              <option value="1.375">Ligera · 1 a 3 días por semana</option>
+              <option value="1.55">Moderada · 3 a 5 días por semana</option>
+              <option value="1.725">Alta · 6 a 7 días por semana</option>
+              <option value="1.9">Muy alta · actividad intensa diaria</option>
+            </select>
+          </div>
+          <div class="col s12 m4 section">
+            <label for="nutri-objetivo" class="grey-text text-lighten-2">Objetivo</label>
+            <select id="nutri-objetivo" name="objetivo" class="browser-default grey darken-3 white-text">
+              <option value="mantener">Mantener peso</option>
+              <option value="perder">Perder peso</option>
+              <option value="ganar">Ganar peso</option>
+            </select>
+          </div>
+          <div class="col s12">
+            <button type="submit" class="btn red darken-4 waves-effect waves-light">Calcular resultados</button>
+          </div>
+        </form>
+
+        <section id="nutri-resultado" aria-labelledby="nutri-titulo-resultado" hidden>
+          <h2 class="card-title" id="nutri-titulo-resultado" tabindex="-1">Resultados estimados</h2>
+          <ul class="collection">
+            <li class="collection-item grey darken-3">Tasa metabólica basal (TMB)<br><strong id="nutri-tmb"></strong></li>
+            <li class="collection-item grey darken-3">Calorías diarias según tu objetivo<br><strong id="nutri-calorias"></strong></li>
+            <li class="collection-item grey darken-3">Proteínas<br><strong id="nutri-proteinas"></strong></li>
+            <li class="collection-item grey darken-3">Carbohidratos<br><strong id="nutri-carbohidratos"></strong></li>
+            <li class="collection-item grey darken-3">Grasas<br><strong id="nutri-grasas"></strong></li>
+          </ul>
+        </section>
+
+        <p class="grey-text text-lighten-2">Estimación orientativa para adultos basada en la ecuación de Mifflin–St Jeor. Las calorías se ajustan por actividad y varían un 10 % por debajo o por encima del mantenimiento según el objetivo.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/materialize-css@1.0.0/dist/js/materialize.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/nutricion.js"></script>
+</body>
+</html>

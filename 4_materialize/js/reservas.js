@@ -70,9 +70,12 @@
 
     var btnArriba = document.getElementById('btn-arriba');
     if (btnArriba) {
-      window.addEventListener('scroll', function () {
-        btnArriba.style.display = window.scrollY > 300 ? 'block' : 'none';
-      });
+      var contenedor = btnArriba.closest('.fixed-action-btn');
+      function actualizarBotonArriba() {
+        contenedor.classList.toggle('hide', window.scrollY <= 300);
+      }
+      window.addEventListener('scroll', actualizarBotonArriba);
+      actualizarBotonArriba();
       btnArriba.addEventListener('click', function () {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
