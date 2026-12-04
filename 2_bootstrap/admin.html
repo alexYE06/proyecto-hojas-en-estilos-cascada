@@ -1,73 +1,117 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>POWER GYM | Panel Admin</title>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/drawer.css">
-  <style>
-    .admin-box { max-width: 900px; margin: 40px auto; background: #141414; border: 1px solid #2b2b2b; border-top: 4px solid #e53935; border-radius: 14px; padding: 28px; }
-  </style>
+  <title>POWER GYM | Panel de administración</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
 <body>
-  <header class="navbar">
-    <a href="bootstrap.html" class="logo">POWER<span>GYM</span></a>
-    <nav><ul class="menu"><li><a href="bootstrap.html">← Volver al inicio</a></li></ul></nav>
+  <header class="navbar bg-body-tertiary border-bottom border-danger border-3">
+    <nav class="container gap-2" aria-label="Navegación principal">
+      <a class="navbar-brand fw-bold fs-3" href="bootstrap.html">POWER<span class="text-danger">GYM</span></a>
+      <div class="d-flex flex-wrap gap-2"><a href="bootstrap.html" class="btn btn-outline-secondary">Inicio</a><a href="horarios.html" class="btn btn-outline-secondary">Horarios</a><a href="perfil.html" class="btn btn-outline-danger">Mi perfil</a></div>
+    </nav>
   </header>
-
-  <main style="padding: 0 20px;">
-    <div class="admin-box">
-      <h1 style="margin-top:0; text-transform:uppercase;">Panel <span style="color:#e53935;">Administrador</span></h1>
-      <p style="color:#aaa;">Administra planes del gimnasio (guardados en localStorage).</p>
-      <form class="drawer-form" id="form-plan" style="max-width:460px;">
-        <input type="text" id="plan-nombre" placeholder="Nombre del plan (ej. Plan Black)" required>
-        <input type="text" id="plan-precio" placeholder="Precio (ej. S/ 149 / mes)" required>
-        <button type="submit" class="btn">Agregar Plan</button>
-      </form>
-      <ul class="drawer-lista" id="lista-planes"></ul>
+  
+  <main id="panel-admin" class="container py-4 py-md-5" hidden>
+    <h1 class="display-5 fw-bold">Panel de administración</h1>
+    <p class="text-body-secondary mb-4">Gestiona las membresías, sedes, clases y cuentas de POWER GYM.</p>
+    <div class="row row-cols-2 row-cols-lg-4 g-3 mb-4">
+      <div class="col">
+        <div class="card h-100 border-top border-danger border-3 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 text-body-secondary">Total de socios</h2>
+            <p class="display-6 fw-bold mb-0" id="metrica-socios">0</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-top border-danger border-3 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 text-body-secondary">Planes activos</h2>
+            <p class="display-6 fw-bold mb-0" id="metrica-planes">0</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-top border-danger border-3 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 text-body-secondary">Sedes</h2>
+            <p class="display-6 fw-bold mb-0" id="metrica-locales">0</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-top border-danger border-3 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 text-body-secondary">Clases</h2>
+            <p class="display-6 fw-bold mb-0" id="metrica-horarios">0</p>
+          </div>
+        </div>
+      </div>
     </div>
+    <p id="mensaje-admin" class="alert d-none" role="status"></p>
+    <section class="card shadow-sm" aria-labelledby="titulo-coleccion">
+      <div class="card-header p-3">
+        <div class="nav nav-pills flex-wrap gap-2" role="group" aria-label="Secciones de administración">
+          <button class="nav-link" type="button" data-coleccion="planes">Planes</button>
+          <button class="nav-link" type="button" data-coleccion="locales">Sedes</button>
+          <button class="nav-link" type="button" data-coleccion="horarios">Horarios</button>
+          <button class="nav-link" type="button" data-coleccion="usuarios">Usuarios y socios</button>
+        </div>
+      </div>
+      <div class="card-body p-3 p-md-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <h2 id="titulo-coleccion" class="h4 mb-0"></h2>
+          <button id="nuevo-registro" type="button" class="btn btn-danger"></button>
+        </div>
+        <div class="table-responsive" role="region" tabindex="0" aria-labelledby="titulo-coleccion">
+          <table class="table table-striped align-middle mb-0">
+            <thead id="encabezado-admin"></thead>
+            <tbody id="tabla-admin"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
-
+  <div class="modal fade" id="editor" tabindex="-1" aria-labelledby="editor-titulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="editor-titulo">Editar registro</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p id="error-editor" class="alert alert-danger d-none" role="alert"></p>
+          <form id="form-editor" class="d-grid gap-3"></form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button type="submit" form="form-editor" class="btn btn-danger">Guardar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="confirmacion" tabindex="-1" aria-labelledby="confirmacion-titulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="confirmacion-titulo">Eliminar registro</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body"><p id="texto-confirmacion" class="mb-0"></p></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button id="eliminar-registro" type="button" class="btn btn-danger">Eliminar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/datos.js"></script>
   <script src="js/auth.js"></script>
-  <script>
-    var u = window.PowerGymAuth.getUser();
-    if (!u || u.rol !== 'admin') window.location.href = 'login.html';
-
-    var KEY = 'powergym_planes';
-    function getPlanes() {
-      try { return JSON.parse(localStorage.getItem(KEY)) || [{ nombre: 'Plan Básico', precio: 'S/ 89 / mes' }, { nombre: 'Plan Pro', precio: 'S/ 129 / mes' }]; }
-      catch (e) { return []; }
-    }
-    function renderPlanes() {
-      var ul = document.getElementById('lista-planes');
-      ul.innerHTML = '';
-      getPlanes().forEach(function (p, i) {
-        var li = document.createElement('li');
-        li.className = 'drawer-item';
-        li.innerHTML = '<div><strong>' + p.nombre + '</strong><br>' + p.precio + '</div>';
-        var b = document.createElement('button');
-        b.className = 'btn-eliminar';
-        b.textContent = '✕';
-        b.onclick = function () {
-          var arr = getPlanes();
-          arr.splice(i, 1);
-          localStorage.setItem(KEY, JSON.stringify(arr));
-          renderPlanes();
-        };
-        li.appendChild(b);
-        ul.appendChild(li);
-      });
-    }
-    document.getElementById('form-plan').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var arr = getPlanes();
-      arr.push({ nombre: document.getElementById('plan-nombre').value.trim(), precio: document.getElementById('plan-precio').value.trim() });
-      localStorage.setItem(KEY, JSON.stringify(arr));
-      this.reset();
-      renderPlanes();
-    });
-    renderPlanes();
-  </script>
+  <script src="js/admin.js"></script>
 </body>
 </html>
