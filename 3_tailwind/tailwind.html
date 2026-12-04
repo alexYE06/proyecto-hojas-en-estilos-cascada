@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>POWER GYM | Entrena sin límites (Tailwind CSS)</title>
+  <!-- Carga Tailwind CSS v4 y define las animaciones de entrada y flotación -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
   <style>
     @keyframes fadeUp {
@@ -234,13 +235,16 @@
     <ul id="lista-reservas" class="space-y-2"></ul>
   </aside>
 
+  <!-- Botón flotante animado para regresar al inicio de la página -->
   <button type="button" id="btn-arriba"
     class="hidden fixed bottom-5 right-5 bg-red-600 hover:bg-red-500 text-white w-11 h-11 rounded-full shadow-lg shadow-red-600/40 cursor-pointer font-bold animate-bounce transition-transform hover:scale-110">↑</button>
 
+  <!-- Pie de página institucional -->
   <footer class="bg-black border-t border-neutral-800 py-5 text-center text-xs text-neutral-500">
     &copy; 2026 POWER GYM PERÚ — Módulo Tailwind CSS
   </footer>
 
+  <!-- Scripts de validación, autenticación/tema y gestión del drawer de reservas -->
   <script src="js/app.js"></script>
   <script src="js/auth.js"></script>
   <script src="js/reservas.js"></script>

@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>POWER GYM | Mi Perfil y Carné Digital</title>
+  <!-- Carga Tailwind CSS v4 y define las animaciones de entrada y escáner QR -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
   <style>
     @keyframes fadeUp {
@@ -35,6 +36,7 @@
 
 <body class="bg-black text-white font-sans antialiased min-h-screen flex flex-col justify-between">
 
+  <!-- Barra de navegación superior fija con enlaces, selector de tema y cierre de sesión -->
   <header class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b-4 border-red-600">
     <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-5 py-3 gap-3">
       <a href="tailwind.html" class="text-3xl font-extrabold tracking-widest uppercase group">
@@ -54,12 +56,14 @@
     </nav>
   </header>
 
+  <!-- Contenedor principal en grid de 12 columnas (Carné a la izquierda y Reservas a la derecha) -->
   <main class="max-w-6xl w-full mx-auto px-5 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
 
     <!-- CARNÉ DIGITAL CON QR SIMULADO, LÁSER ESCÁNER Y ESTADO DE MEMBRESÍA -->
     <section class="lg:col-span-5 animate-[fadeUp_0.6s_ease-out_both]">
       <div
         class="perfil-box group bg-neutral-900 border border-neutral-800 hover:border-red-600/70 border-t-4 border-t-red-600 rounded-2xl p-6 shadow-2xl transition-all duration-300 hover:-translate-y-1.5 hover:shadow-red-600/20">
+        <!-- Cabecera del carné y etiqueta dinámica del estado de membresía -->
         <div class="flex justify-between items-start mb-4">
           <div>
             <span class="text-xs uppercase tracking-widest text-neutral-400 font-bold">Carné Digital Oficial</span>
@@ -95,12 +99,14 @@
           </svg>
         </div>
 
+        <!-- Identificación textual del socio activo -->
         <div class="text-center mb-5">
           <h2 id="perfil-nombre" class="text-xl font-extrabold text-white">-</h2>
           <p id="perfil-email" class="text-xs text-neutral-400 mt-0.5">-</p>
           <p class="text-xs font-mono text-red-500 font-bold mt-1">ID SOCIO: PG-2026-0419</p>
         </div>
 
+        <!-- Resumen contractual de plan, sede y fecha de vencimiento -->
         <div class="bg-neutral-800/80 border border-neutral-700 rounded-xl p-4 space-y-2 text-xs">
           <div class="flex justify-between">
             <span class="text-neutral-400">Plan Contratado:</span>
@@ -116,6 +122,7 @@
           </div>
         </div>
 
+        <!-- Botón para alternar visualmente el estado de la membresía -->
         <button type="button" id="btn-toggle-membresia"
           class="mt-4 w-full border border-neutral-700 hover:border-red-500 hover:bg-neutral-800 text-neutral-300 text-xs font-bold uppercase py-2.5 rounded-lg transition-all duration-300 active:scale-95 cursor-pointer">
           Alternar Estado (Activa / Por vencer)
@@ -125,6 +132,7 @@
 
     <!-- RESERVA Y CANCELACIÓN DE CLASES EN localStorage -->
     <section class="lg:col-span-7 space-y-6 animate-[fadeUp_0.8s_ease-out_both]">
+      <!-- Tarjeta con formulario para separar cupos en clases grupales -->
       <div
         class="perfil-box bg-neutral-900 border border-neutral-800 border-t-4 border-t-red-600 rounded-2xl p-6 shadow-2xl">
         <h2 class="text-xl font-extrabold uppercase mb-1">Reservar <span class="text-red-600">Clase Grupal</span></h2>
@@ -162,66 +170,4 @@
 
           <div class="sm:col-span-2">
             <button type="submit"
-              class="w-full bg-red-600 hover:bg-red-500 text-white font-bold uppercase py-3 rounded-lg shadow-lg shadow-red-600/25 transition-all duration-300 hover:scale-[1.01] active:scale-95 cursor-pointer text-sm">
-              + Confirmar Reserva de Cupo
-            </button>
-          </div>
-        </form>
-      </div>
-
-      <div class="perfil-box bg-neutral-900 border border-neutral-800 rounded-2xl p-6 shadow-2xl">
-        <h3 class="text-lg font-extrabold uppercase mb-4">Mis Cupos <span class="text-red-600">Reservados</span></h3>
-        <ul id="lista-reservas" class="space-y-3"></ul>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="bg-black border-t border-neutral-800 py-4 text-center text-xs text-neutral-500">
-    &copy; 2026 POWER GYM PERÚ — Perfil de Socio
-  </footer>
-
-  <script src="js/auth.js"></script>
-  <script src="js/reservas.js"></script>
-  <script>
-    (function () {
-      var user = window.PowerGymAuth.getUser();
-      if (!user) {
-        user = { nombre: 'Jefferson Molleapaza', email: 'socio@powergym.pe', rol: 'usuario' };
-        window.PowerGymAuth.setUser(user);
-      }
-
-      document.getElementById('perfil-nombre').textContent = user.nombre;
-      document.getElementById('perfil-email').textContent = user.email;
-      document.getElementById('reserva-nombre').value = user.nombre;
-
-      var estadoActual = localStorage.getItem('powergym_estado_membresia') || 'Activa';
-      var badge = document.getElementById('estado-membresia-badge');
-
-      function pintarEstado(estado) {
-        if (estado === 'Activa') {
-          badge.textContent = 'Membresía Activa';
-          badge.className = 'px-3 py-1 rounded-full text-xs font-extrabold uppercase bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 transition-all duration-300';
-        } else {
-          badge.textContent = 'Por vencer';
-          badge.className = 'px-3 py-1 rounded-full text-xs font-extrabold uppercase bg-amber-400/20 text-amber-300 border border-amber-400/40 animate-pulse transition-all duration-300';
-        }
-      }
-
-      pintarEstado(estadoActual);
-
-      document.getElementById('btn-toggle-membresia').addEventListener('click', function () {
-        estadoActual = estadoActual === 'Activa' ? 'Por vencer' : 'Activa';
-        localStorage.setItem('powergym_estado_membresia', estadoActual);
-        pintarEstado(estadoActual);
-      });
-
-      document.getElementById('btn-cerrar-sesion').addEventListener('click', function () {
-        window.PowerGymAuth.setUser(null);
-        window.location.href = 'login.html';
-      });
-    })();
-  </script>
-</body>
-
-</html>
+              class="w-full bg-red-600 hover:bg-red-500 text-white font-bold uppercase py-3 rounded-lg shadow-lg shadow-red-600/25 transition-all duration-300 hover:scale-[1.01] active:scale-
