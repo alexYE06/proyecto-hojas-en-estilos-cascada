@@ -1,0 +1,20 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#0f0f0f;color:#fff}
+header{background:#111;padding:15px 30px;display:flex;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;margin:0 10px;font-weight:bold}
+.logo{color:#ffcc00;font-size:22px}
+.container{max-width:1100px;margin:auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#1c1c1c;border-radius:12px;padding:20px;position:relative;border:1px solid #333}
+.card.popular{border:2px solid #ffcc00;transform:scale(1.03)}
+.badge{position:absolute;top:-12px;right:15px;background:#ffcc00;color:#000;padding:5px 12px;border-radius:20px;font-weight:bold;font-size:12px}
+.precio{font-size:32px;color:#ffcc00;font-weight:bold}
+.precio span{font-size:14px;color:#fff}
+ul{padding-left:18px;line-height:1.8}
+.btn{background:#ffcc00;color:#000;border:none;padding:12px;width:100%;border-radius:8px;font-weight:bold;cursor:pointer;margin-top:10px}
+.btn-outline{background:transparent;color:#ffcc00;border:1px solid #ffcc00}
+input,select{width:100%;padding:10px;margin:6px 0;border-radius:8px;border:none}
+.ticket{background:#e8ffe8;color:#000;padding:15px;border-radius:10px;margin-top:15px;text-align:center;display:none}
+.mapa iframe{width:100%;height:200px;border:0;border-radius:10px}
+.tag{display:inline-block;background:#333;padding:4px 10px;border-radius:20px;font-size:12px;margin:2px}
+.disponible{color:#2ecc71;font-weight:bold}
